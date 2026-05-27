@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Shadows Store</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0d0d0d;color:#fff}
+header{background:#111;padding:20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #c40000;position:sticky;top:0}
+.logo{font-size:30px;font-weight:700;color:#ff1a1a;text-transform:uppercase;letter-spacing:2px}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+nav a:hover{color:#ff1a1a}
+.hero{height:380px;background:linear-gradient(135deg,#0d0d0d,#4a0000);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hero h1{font-size:56px}
+.hero p{margin-top:10px;color:#ccc;font-size:20px}
+.btn{margin-top:20px;background:#c40000;color:#fff;padding:14px 28px;border:none;border-radius:10px;cursor:pointer}
+.container{padding:40px}
+.section-title{font-size:30px;color:#ff1a1a;margin-bottom:24px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.card{background:#161616;border-radius:16px;overflow:hidden}
+.card img{width:100%;height:280px;object-fit:cover}
+.card-content{padding:16px}
+.price{font-size:22px;color:#ff1a1a;font-weight:bold;margin-top:8px}
+.buy{margin-top:12px;width:100%;padding:10px;background:#c40000;border:none;border-radius:8px;color:#fff;cursor:pointer}
+.checkout,.admin,.login{background:#121212;margin-top:40px;padding:28px;border-radius:16px}
+input,select{width:100%;padding:12px;margin-top:12px;background:#1b1b1b;border:1px solid #333;color:#fff;border-radius:8px}
+footer{margin-top:50px;padding:25px;text-align:center;background:#111;border-top:2px solid #c40000}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Shadows</div>
+<nav>
+<a href="#">Início</a>
+<a href="#">Jogos</a>
+<a href="#">Carrinho</a>
+<a href="#">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Shadows Store</h1>
+<p>Jogos digitais com entrega imediata e pagamento via Pix</p>
+<button class="btn">Ver catálogo</button>
+</section>
+
+<div class="container">
+<h2 class="section-title">Jogos Populares</h2>
+<div class="games">
+<div class="card"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e"><div class="card-content"><h3>Cyberpunk 2077</h3><div class="price">R$49,90</div><button class="buy">Comprar</button></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420"><div class="card-content"><h3>GTA V</h3><div class="price">R$29,90</div><button class="buy">Comprar</button></div></div>
+</div>
+
+<div class="checkout">
+<h2 class="section-title">Checkout via Pix</h2>
+<input placeholder="Seu nome"/>
+<input placeholder="Seu e-mail"/>
+<select><option>Pix</option></select>
+<button class="btn">Finalizar compra</button>
+</div>
+
+<div class="login">
+<h2 class="section-title">Login</h2>
+<input placeholder="Entrar com Google"/>
+<button class="btn">Continuar com Google</button>
+</div>
+
+<div class="admin">
+<h2 class="section-title">Painel Admin</h2>
+<input placeholder="Nome do jogo"/>
+<input placeholder="Preço"/>
+<input placeholder="URL da capa"/>
+<button class="btn">Adicionar jogo</button>
+</div>
+</div>
+<footer>© 2026 Shadows Store</footer>
+</body>
+</html>
